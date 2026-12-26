@@ -1,8 +1,13 @@
-# 88x31 cLuB Changelog — v0.35–v0.51.38
+# 88x31 cLuB Changelog — v0.35–v0.51.39
 
 Newest first. Times are Hawaii time (HST). Older entries: `changelog-v0.34.md`.
 
 ---
+
+## v0.51.39 — "Wish Granted"
+**Fri Dec 25, 2026 · 7:18 PM HST**
+
+- You can post a board wish for any common button, as the picker already offers. Removed: the "No such button." refusal for commons you haven't seen.
 
 ## v0.51.38 — "One Run Only"
 **Mon Nov 9, 2026 · 1:01 AM HST**

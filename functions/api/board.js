@@ -30,9 +30,10 @@ export async function onRequestPost({ request, env }) {
   let r;
   switch (b.action) {
     case "request": {
-      // you can only wish for buttons you've seen (hidden until seen)
+      // you can only wish for buttons you've seen (hidden until seen); commons are never hidden, same as the picker (v0.51.39)
       const seen = await seenSet(env, me);
-      r = seen && !seen.has(Number(b.design_id)) ? { error: "No such button." } : await postRequest(env, me.id, Number(b.design_id), b.foil || null);
+      const common = await env.DB.prepare("SELECT 1 FROM designs WHERE id = ? AND rarity = 'common'").bind(Number(b.design_id)).first();
+      r = !common && seen && !seen.has(Number(b.design_id)) ? { error: "No such button." } : await postRequest(env, me.id, Number(b.design_id), b.foil || null);
       break;
     }
     case "cancel_request": r = await cancelRequest(env, me.id, Number(b.id)); break;
