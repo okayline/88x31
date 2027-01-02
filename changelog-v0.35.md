@@ -1,8 +1,13 @@
-# 88x31 cLuB Changelog — v0.35–v0.51.39
+# 88x31 cLuB Changelog — v0.35–v0.52
 
 Newest first. Times are Hawaii time (HST). Older entries: `changelog-v0.34.md`.
 
 ---
+
+## v0.52 — "Since a Witch Was Crowned"
+**Fri Jan 1, 2027 · 8:57 PM HST**
+
+- Your buttons can remember what was happening out on the Left 4 Dead servers. Now and then one you find carries a new mark in its history, like "was the first one found since a Witch was crowned". Removed: nothing.
 
 ## v0.51.39 — "Wish Granted"
 **Fri Dec 25, 2026 · 7:18 PM HST**
