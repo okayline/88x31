@@ -1,8 +1,13 @@
-# 88x31 cLuB Changelog — v0.35–v0.52
+# 88x31 cLuB Changelog — v0.35–v0.53
 
 Newest first. Times are Hawaii time (HST). Older entries: `changelog-v0.34.md`.
 
 ---
+
+## v0.53 — "That Very Minute"
+**Fri Jan 1, 2027 · 9:21 PM HST**
+
+- A button can also remember what was going on out there the very minute you found it, like "was found the minute a whole team went down". Removed: nothing.
 
 ## v0.52 — "Since a Witch Was Crowned"
 **Fri Jan 1, 2027 · 8:57 PM HST**
